@@ -1,0 +1,5 @@
+*.so
+*.o
+*.out
+
+/tmp/runtime_bridge.log
